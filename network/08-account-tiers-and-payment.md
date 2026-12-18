@@ -89,11 +89,10 @@ En Chine continentale, après un clic sur « Confirmer le paiement », la page a
 - Les points permettent aussi de renouveler au mois (compté 30 jours) ou à l'année (compté 365 jours), mais sans aucune remise.
 - Pour qui : ceux qui ne s'en servent qu'une dizaine de jours par mois, ou qui n'en ont besoin que quelques jours avant un séjour en Chine. Si vous l'utilisez tous les jours, l'abonnement mensuel est plus avantageux ; en formule Essentiel, au-delà de 14 jours par mois, prenez l'abonnement mensuel.
 
-## Essai gratuit, parrainage et service inclus avec un routeur
+## Essai gratuit et parrainage
 
 - Essai : à demander en page d'accueil après l'inscription, sans carte bancaire ; un code d'essai est envoyé par e-mail et vous saisissez ce code à 6 chiffres pour l'activer ; une seule fois par compte, 30 minutes ; le routeur n'est pas utilisable pendant l'essai.
 - Parrainage : quand un ami s'inscrit via votre lien de parrainage et effectue son premier paiement, vous recevez chacun 15 points, crédités directement sur votre solde, quelle que soit la formule et sans limite de nombre. La formule Essentiel consomme 1 point par jour : 15 points valent donc environ 15 jours, utilisables pour prolonger à la journée.
-- Le service inclus avec l'achat d'un routeur (modèles « 2 ans ») est converti en proportion inverse du prix, pour la même valeur quelle que soit la formule : Essentiel 2 ans, Standard 12 mois, Pro 6 mois, Élite 3 mois, Entreprise 1 mois ; rien en plus pour Ultime.
 
 ## Après l'expiration
 
