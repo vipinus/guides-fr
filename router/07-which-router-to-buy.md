@@ -2,7 +2,7 @@
 
 > Version sur le site (plus détaillée) : https://www.leotun.com/fr/guides/router?utm_source=github&utm_content=router-07
 
-Le routeur résout le problème du « trop d'appareils, dont certains ne peuvent pas installer de client » : le VPN est configuré une fois sur le routeur, et le téléviseur, la console de jeu, l'enceinte connectée et le téléphone du parent âgé passent tous automatiquement par lui, sans rien installer. Il suffit d'un routeur qu'on peut flasher et de dix minutes de flashage. **Les six formules payantes permettent toutes d'utiliser un routeur, et chacune en lie de 1 à 6.**
+Le routeur résout le problème du « trop d'appareils, dont certains ne peuvent pas installer de client » : le VPN est configuré une fois sur le routeur, et le téléviseur, la console de jeu, l'enceinte connectée et le téléphone du parent âgé passent tous automatiquement par lui, sans rien installer. Il suffit d'un routeur qu'on peut flasher et de dix minutes de flashage. **Les quatre formules payantes permettent toutes d'utiliser un routeur, et chacune en lie de 1 à 4.**
 
 ## Quand en prendre un, et quand s'en passer
 
@@ -61,11 +61,11 @@ Quand ne pas le choisir : pour un modèle portable avec deux ports filaires, le 
 
 ## FAQ
 
-**Le routeur compte-t-il pour un appareil ?** Chaque routeur occupe une place sur le compte (selon la formule : Essentiel 2, Standard 4, Pro 8, Élite 16, Entreprise 32, Ultime 64 appareils en ligne en même temps), et les appareils derrière lui ne sont pas comptés séparément.
+**Le routeur compte-t-il pour un appareil ?** Chaque routeur occupe une place sur le compte (selon la formule : Personnel 2, Famille 4, Entreprise 8, Ultime 16 appareils en ligne en même temps), et les appareils derrière lui ne sont pas comptés séparément.
 
 **Peut-il servir à regarder des vidéos chinoises depuis l'étranger ?** Oui, choisissez la région Chine pour la ligne. Le routeur fait entrer tout le réseau local dans le VPN, et l'IPv6 et le DNS des appareils ne peuvent pas sortir à côté, si bien que les messages de « restriction de droits » apparaissent moins souvent que lorsqu'un téléphone se connecte seul. Voir [06](06-unlock-chinese-video-with-router.md).
 
 **Le firmware contient-il une porte dérobée ?** Il est compilé à partir d'OpenWrt, en y ajoutant seulement le composant qui se connecte au VPN et les règles de routage sélectif ; le VPN n'enregistre que la durée de connexion et le trafic total pour la facturation, et n'enregistre pas ce que vous consultez.
 
 ---
-Rédigé par l'équipe [LeoTun](https://www.leotun.com/fr?utm_source=github&utm_content=router-07) · Une question ? Consultez la [page de contact](https://www.leotun.com/fr/contact?utm_source=github&utm_content=router-07) (groupes, e-mail et assistance y sont tous indiqués) · Inscrivez-vous pour un essai gratuit de 30 minutes ; invitez un ami qui paie et vous recevez chacun 15 points (environ 15 jours en formule Essentiel), une offre durable
+Rédigé par l'équipe [LeoTun](https://www.leotun.com/fr?utm_source=github&utm_content=router-07) · Une question ? Consultez la [page de contact](https://www.leotun.com/fr/contact?utm_source=github&utm_content=router-07) (groupes, e-mail et assistance y sont tous indiqués) · Inscrivez-vous pour un essai gratuit de 30 minutes ; invitez un ami qui paie et vous recevez chacun 15 points (environ 15 jours en formule Personnel), une offre durable
