@@ -6,7 +6,7 @@ L'accès routeur est lié au compte par l'adresse matérielle (MAC) : la premiè
 
 ## Règles
 
-- Nombre de routeurs qu'un compte peut lier selon la formule : Essentiel 1, Standard 2, Pro 3, Élite 4, Entreprise 5, Ultime 6 ; tant que la limite n'est pas atteinte, un nouveau routeur se lie automatiquement à sa première connexion.
+- Nombre de routeurs qu'un compte peut lier selon la formule : Personnel 1, Famille 2, Entreprise 3, Ultime 4 ; tant que la limite n'est pas atteinte, un nouveau routeur se lie automatiquement à sa première connexion.
 - Aucune restriction dans l'autre sens : un même routeur peut servir successivement à plusieurs comptes (des membres de la famille qui se connectent chacun avec leur compte).
 - Les clients comme les téléphones et les ordinateurs ne sont pas concernés par cette règle ; ils sont comptés selon le nombre d'appareils en ligne en même temps.
 
@@ -22,4 +22,4 @@ Si l'ancien routeur est en panne ou hors de portée, déliez-le simplement : il 
 Un « conflit de liaison » vient généralement de ce que la limite de routeurs liés est atteinte : déliez un routeur inutilisé dans la rubrique Routeur, ou passez à une formule supérieure.
 
 ---
-Rédigé par l'équipe [LeoTun](https://www.leotun.com/fr?utm_source=github&utm_content=router-05) · Une question ? Consultez la [page de contact](https://www.leotun.com/fr/contact?utm_source=github&utm_content=router-05) (groupes, e-mail et assistance y sont tous indiqués) · Inscrivez-vous pour un essai gratuit de 30 minutes ; invitez un ami qui paie et vous recevez chacun 15 points (environ 15 jours en formule Essentiel), une offre permanente
+Rédigé par l'équipe [LeoTun](https://www.leotun.com/fr?utm_source=github&utm_content=router-05) · Une question ? Consultez la [page de contact](https://www.leotun.com/fr/contact?utm_source=github&utm_content=router-05) (groupes, e-mail et assistance y sont tous indiqués) · Inscrivez-vous pour un essai gratuit de 30 minutes ; invitez un ami qui paie et vous recevez chacun 15 points (environ 15 jours en formule Personnel), une offre permanente
